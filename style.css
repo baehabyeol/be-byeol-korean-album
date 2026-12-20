@@ -5710,3 +5710,52 @@ html body .site-footer {
         padding: 10px 12px;
     }
 }
+/* =================================
+   FINAL MOBILE LAYOUT FIX
+================================= */
+
+@media (max-width: 650px) {
+
+    html body .site-header {
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 12px !important;
+        padding: 18px 12px !important;
+    }
+
+    html body .site-header .main-nav {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        justify-items: center !important;
+        gap: 6px 2px !important;
+    }
+
+    html body .site-header .main-nav a {
+        font-size: 11px !important;
+        padding: 8px 4px !important;
+        text-align: center !important;
+        white-space: nowrap !important;
+    }
+
+    html body .album-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 20px !important;
+    }
+
+    html body .album-card {
+        width: 100% !important;
+        min-height: 200px !important;
+        padding: 28px !important;
+    }
+
+    html body .album-card h3 {
+        font-size: 24px !important;
+        overflow-wrap: break-word;
+    }
+
+    html body .album-card p {
+        font-size: 14px !important;
+    }
+}
